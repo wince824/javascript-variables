@@ -1,0 +1,10 @@
+let num1, num2, name ;
+const results = num1 + num2 ;
+num1 = 3 ;
+num2 = 5 ;
+name = "Wince" ;
+ alert (num1 + num2);
+alert (num1 - num2);
+alert (num1 * num2);
+alert (num1 / num2);
+alert (`Hello ${name}, the result of num1 + num2 is ${num1 + num2}`);
